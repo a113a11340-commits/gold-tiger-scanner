@@ -402,28 +402,21 @@ def push_discord(df_sig):
 st.title("金虎男法則（網頁版）")
 st.caption(f"{datetime.now().strftime('%Y-%m-%d %H:%M')}｜突破（帶量＋均線上揚）／跌破｜資料來源 Yahoo Finance")
 
-# ---- 左側欄：分頁設定 ----
+# 直接使用 CONFIG 內建分頁，不再需要手動輸入
+sheets = CONFIG["SHEETS"]
+
+# ---- 左側欄：簡易設定 ----
 with st.sidebar:
-    st.header("分頁設定")
-    st.caption("每行一個分頁，格式：名稱,gid")
-    default_text = "\n".join(f"{k},{v}" for k, v in CONFIG["SHEETS"].items())
-    sheets_text = st.text_area("要掃描的分頁", value=default_text, height=140)
+    st.header("設定")
+    st.caption("目前內建分頁：")
+    for name, gid in sheets.items():
+        st.text(f"• {name} (gid={gid})")
     auto_push = st.checkbox("掃描完成後自動推播 Discord", value=False)
     if st.button("清除快取"):
         st.cache_data.clear()
         SYMBOL_CACHE.clear()
         st.session_state.pop("gt_results", None)
         st.rerun()
-
-sheets = {}
-for line in sheets_text.splitlines():
-    if "," in line:
-        name, gid = [x.strip() for x in line.split(",", 1)]
-        if name and gid.isdigit():
-            sheets[name] = gid
-
-if not sheets:
-    st.warning("請先在左側（或 CONFIG['SHEETS']）填入分頁名稱與正確的 gid 數字。")
 
 col1, col2 = st.columns(2)
 do_scan = col1.button("🚀 掃描全部分頁", type="primary", use_container_width=True, disabled=not sheets)
