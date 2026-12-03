@@ -75,10 +75,10 @@ CONFIG = {
     # ⚠️ 請把「請填gid」換成實際的 gid 數字（見上方說明）。
     # 不要放「訊號彙整」，那是輸出分頁。
     "SHEETS": {
-        "工作表1": "https://docs.google.com/spreadsheets/d/1OGsbVKW-h8xwWq_9EO-W172WvdPbfDwjTx533WKaaX4/edit?gid=0#gid=0",
-        "工作表10": "https://docs.google.com/spreadsheets/d/1OGsbVKW-h8xwWq_9EO-W172WvdPbfDwjTx533WKaaX4/edit?gid=319819318#gid=319819318",
-        "工作表2": "https://docs.google.com/spreadsheets/d/1OGsbVKW-h8xwWq_9EO-W172WvdPbfDwjTx533WKaaX4/edit?gid=1779050796#gid=1779050796",
-        "工作表3": "https://docs.google.com/spreadsheets/d/1OGsbVKW-h8xwWq_9EO-W172WvdPbfDwjTx533WKaaX4/edit?gid=462300633#gid=462300633",
+        "工作表1": "0",
+        "工作表10": "319819318",
+        "工作表2": "1779050796",
+        "工作表3": "=462300633",
     },
 
     # 歷史資料區間。長均線超過 200 日時改 "2y"。
