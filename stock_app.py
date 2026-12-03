@@ -75,17 +75,17 @@ CONFIG = {
     # ⚠️ 請把「請填gid」換成實際的 gid 數字（見上方說明）。
     # 不要放「訊號彙整」，那是輸出分頁。
     "SHEETS": {
-        "工作表1": "請填gid",
-        "工作表10": "請填gid",
-        "工作表2": "請填gid",
-        "工作表3": "請填gid",
+        "工作表1": "https://docs.google.com/spreadsheets/d/1OGsbVKW-h8xwWq_9EO-W172WvdPbfDwjTx533WKaaX4/edit?gid=0#gid=0",
+        "工作表10": "https://docs.google.com/spreadsheets/d/1OGsbVKW-h8xwWq_9EO-W172WvdPbfDwjTx533WKaaX4/edit?gid=319819318#gid=319819318",
+        "工作表2": "https://docs.google.com/spreadsheets/d/1OGsbVKW-h8xwWq_9EO-W172WvdPbfDwjTx533WKaaX4/edit?gid=1779050796#gid=1779050796",
+        "工作表3": "https://docs.google.com/spreadsheets/d/1OGsbVKW-h8xwWq_9EO-W172WvdPbfDwjTx533WKaaX4/edit?gid=462300633#gid=462300633",
     },
 
     # 歷史資料區間。長均線超過 200 日時改 "2y"。
     "HISTORY_RANGE": "1y",
 
     # 同時抓資料的執行緒數。Yahoo 若常擋請求，調小（例如 6）。
-    "WORKERS": 12,
+    "WORKERS": 45,
 
     # 試算表 CSV 快取秒數（按「清除快取」可強制重抓）。
     "CACHE_TTL": 120,
